@@ -13,7 +13,7 @@ npm run typecheck
 npm run build
 ```
 
-After `npm run build`, the static output is in `out/`. Vercel: import the repository; framework preset Next.js, build command `npm run build`, output directory `out`. No environment variables or serverless functions required. Downloadable checklist is served from `public/downloads/`.
+After `npm run build`, the static output is in `out/`. Vercel: import the repository; framework preset Other (static site), build command `npm run build`, output directory `out`. No environment variables or serverless functions required. Downloadable checklist is served from `public/downloads/`.
 
 ## Files and maintenance
 
@@ -54,6 +54,6 @@ Target repository: https://github.com/Sasisampath/Free-AI-Harness-Guide
 
 ## Vercel deployment settings
 
-Import this repository at the root after launch approval. Select Next.js, Node.js 24.x, `npm ci` for install, `npm run build` for build, and `out` for output. The checked-in `vercel.json`, `package-lock.json` and `.nvmrc` record these settings. No environment variables are needed. To inspect the production export locally, serve `out/` with a static server; do not use `next start`. Keep the HTML robots metadata, `robots.txt`, and Vercel `X-Robots-Tag` header until public indexing is approved.
+Import this repository at the root after launch approval. Select Other (static-site), Node.js 24.x, `npm ci` for install, `npm run build` for build, and `out` for output. The checked-in `vercel.json`, `package-lock.json` and `.nvmrc` record these settings. No environment variables are needed. To inspect the production export locally, serve `out/` with a static server; do not use `next start`. Keep the HTML robots metadata, `robots.txt`, and Vercel `X-Robots-Tag` header until public indexing is approved.
 
 The PostCSS override pins a patched transitive build dependency; review it when upgrading Next.js and re-run the package audit and production build.
